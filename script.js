@@ -15,7 +15,7 @@ const portals = [
     logo: "portal-logos/portal-3.png"
   },
   {
-    name: "LOOKER",
+    name: "SalesXlens",
     href: "https://unileverump.cloud.looker.com/",
     logo: "portal-logos/portal-4.png"
   }
