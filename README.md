@@ -1,12 +1,49 @@
 # Digital Transformation Portal
 
-Static website package for deployment on Vercel or GitHub Pages.
+A responsive static portal developed for quick access to four digital platforms:
 
-## Files to edit
-- `script.js` → update portal names, links, and logo file paths
-- `portal-logos/` → replace dummy portal logo images
-- `assets/unilever-logo.svg` → replace with official logo if needed
-- `assets/bg-hero.png` → replace background image if needed
+- UCube
+- DCODE
+- Dunamis
+- SalesXlens
+
+The website can be deployed directly through **Vercel** or **GitHub Pages**. No installation, package manager, or build command is required.
+
+---
+
+## Files You May Need to Edit
+
+### 1. Team Names and Designations
+
+Open:
+
+`EDIT-TEAM-HERE.js`
+
+Update only the names and designations inside the quotation marks.
+
+Example:
+
+```javascript
+const TEAM_MEMBERS = {
+  leadership: [
+    {
+      name: "LEADERSHIP MEMBER 1",
+      designation: "Designation",
+      photo: "team-photos/team-1.png"
+    },
+    {
+      name: "LEADERSHIP MEMBER 2",
+      designation: "Designation",
+      photo: "team-photos/team-2.png"
+    }
+  ],
+
+  execution: {
+    name: "YOUR NAME",
+    designation: "Your Designation",
+    photo: "team-photos/team-3.png"
+  }
+};
 
 ## Vercel deployment
 1. Upload this folder to a GitHub repository
