@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Digital Transformation Portal" />
+  <meta name="theme-color" content="#020b2b" />
+  <title>Digital Transformation Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar" aria-label="Portal header">
+      <img
+        class="unilever-logo"
+        src="assets/unilever-logo.png"
+        alt="Unilever"
+      />
+
+      <button class="team-trigger team-trigger--top" type="button" data-open-team>
+        <span class="team-trigger__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M16 20v-1.5a4.5 4.5 0 0 0-4.5-4.5h-5A4.5 4.5 0 0 0 2 18.5V20" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M22 20v-1.5a4.5 4.5 0 0 0-3.4-4.36" />
+            <path d="M15.6 3.14a4 4 0 0 1 0 7.72" />
+          </svg>
+        </span>
+        Meet the team
+      </button>
+    </header>
+
+    <main class="main-content">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Welcome to</p>
+        <h1 id="page-title">Digital Transformation Portal</h1>
+        <p class="hero-subtitle">Your one-stop access to essential platforms, tools, and insights</p>
+        <div class="title-accent" aria-hidden="true"></div>
+      </section>
+
+      <nav class="portal-grid" id="portal-grid" aria-label="Digital Transformation Portal links"></nav>
+    </main>
+
+    <footer class="team-footer">
+      <div class="team-footer__message">
+        <span class="team-footer__network" aria-hidden="true">
+          <svg viewBox="0 0 64 64" focusable="false">
+            <circle cx="32" cy="32" r="5" />
+            <circle cx="10" cy="12" r="4" />
+            <circle cx="54" cy="12" r="4" />
+            <circle cx="10" cy="52" r="4" />
+            <circle cx="54" cy="52" r="4" />
+            <circle cx="32" cy="6" r="4" />
+            <circle cx="32" cy="58" r="4" />
+            <path d="M28 28 13 15M36 28l15-13M28 36 13 49M36 36l15 13M32 27V10M32 37v17" />
+          </svg>
+        </span>
+        <span>
+          Designed &amp; developed by the
+          <strong>CD COE Team</strong>
+        </span>
+      </div>
+
+      <button class="team-trigger team-trigger--footer" type="button" data-open-team>
+        <span class="team-trigger__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M16 20v-1.5a4.5 4.5 0 0 0-4.5-4.5h-5A4.5 4.5 0 0 0 2 18.5V20" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M22 20v-1.5a4.5 4.5 0 0 0-3.4-4.36" />
+            <path d="M15.6 3.14a4 4 0 0 1 0 7.72" />
+          </svg>
+        </span>
+        <span>Meet the team</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </button>
+    </footer>
+  </div>
+
+  <div class="modal" id="team-modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-team></div>
+
+    <section
+      class="modal__dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="team-modal-title"
+      tabindex="-1"
+    >
+      <button class="modal__close" type="button" aria-label="Close team details" data-close-team>
+        <span aria-hidden="true">×</span>
+      </button>
+
+      <div class="modal__header">
+        <span class="modal__people-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M16 20v-1.5a4.5 4.5 0 0 0-4.5-4.5h-5A4.5 4.5 0 0 0 2 18.5V20" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M22 20v-1.5a4.5 4.5 0 0 0-3.4-4.36" />
+            <path d="M15.6 3.14a4 4 0 0 1 0 7.72" />
+          </svg>
+        </span>
+        <h2 id="team-modal-title">
+          The people behind the <span>Digital Transformation Portal</span>
+        </h2>
+      </div>
+
+      <div class="modal__content">
+        <section class="team-section" aria-labelledby="leadership-title">
+          <h3 class="section-heading" id="leadership-title">
+            <span></span>
+            Product Vision &amp; Business Leadership
+            <span></span>
+          </h3>
+          <div class="leadership-grid" id="leadership-grid"></div>
+        </section>
+
+        <section class="team-section" aria-labelledby="execution-title">
+          <h3 class="section-heading" id="execution-title">
+            <span></span>
+            End-to-End Portal Design, Development &amp; Execution
+            <span></span>
+          </h3>
+          <div id="execution-card"></div>
+        </section>
+      </div>
+    </section>
+  </div>
+
+  <!-- Edit only this file for team names, designations and photos. -->
+  <script src="EDIT-TEAM-HERE.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
